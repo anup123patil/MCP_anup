@@ -1,0 +1,35 @@
+[    4830ms] [LOG] forms @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[    4942ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202610070101/pubads_impl.js?cb=122881521:22
+[10534337ms] [LOG] forms @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10534473ms] [LOG] forms @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10537745ms] [LOG] forms @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10542297ms] [LOG] forms @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10570135ms] [LOG] alerts @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10607702ms] [LOG] alerts @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10750390ms] [LOG] alerts @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10759898ms] [LOG] forms @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10760231ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202610070101/pubads_impl.js?cb=122881521:22
+[10766888ms] [LOG] alerts @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10844324ms] [LOG] automation-practice-form @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10858731ms] [LOG] automation-practice-form @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10858914ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202610070101/pubads_impl.js?cb=122881521:22
+[10861007ms] [WARNING] GSAP target .badge1 .letter not found. https://greensock.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/gsap.min.js:9
+[10861008ms] [WARNING] GSAP target  not found. https://greensock.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/gsap.min.js:9
+[10861030ms] [WARNING] GSAP target .bg-f1 not found. https://greensock.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/gsap.min.js:9
+[10861032ms] [WARNING] GSAP target .bg-f1 not found. https://greensock.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/gsap.min.js:9
+[10861039ms] [WARNING] GSAP target .badge5 .letter not found. https://greensock.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/gsap.min.js:9
+[10861039ms] [WARNING] GSAP target  not found. https://greensock.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/gsap.min.js:9
+[10861052ms] [LOG] 13.1 @ https://s0.2mdn.net/sadbundle/3982900799838168059/2701G0018_0004_8931388_in_csg_ent_fy27q2w03_oa_ccf_bfy-smart_engage-animated-oa_300x250_custom.js:95
+[10864641ms] [LOG] alerts @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10919407ms] [LOG] alerts @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10919530ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202610070101/pubads_impl.js?cb=122881521:22
+[10959506ms] [LOG] alertsWindows @ https://demoqa.com/assets/index-D_rDx8ml.js:38
+[10959598ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202610070101/pubads_impl.js?cb=122881521:22
+[10961293ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&redir=https%3A%2F%2Fcm.g.doubleclick.net%2Fpixel%3Fgoogle_nid%3Dspotxchange_dbm%26google_hm%3D%24SPOTX_BASE64_USER_ID:0
+[10961396ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://sync.search.spotxchange.com/partner?adv_id=7025&uid=CAESEMxzVbY0QktUSJDzhafM54w&google_cver=1:0
+[10963004ms] [TIMEEND] a: 0.015869140625 ms @ https://static.adsafeprotected.com/sca.17.6.4.js:31

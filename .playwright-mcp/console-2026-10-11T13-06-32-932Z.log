@@ -1,0 +1,16 @@
+[   12584ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ http://automationpractice.pl/favicon.ico:0
+[   19698ms] [ERROR] Access to XMLHttpRequest at 'https://ipv6.whatismyip.akamai.com/' from origin 'https://gomf6.roachtraffic.cc' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://gomf6.roachtraffic.cc/?ed60434f11e7477e:0
+[   19698ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipv6.whatismyip.akamai.com/:0
+[   19712ms] [ERROR] Access to XMLHttpRequest at 'https://ipv4.whatismyip.akamai.com/' from origin 'https://gomf6.roachtraffic.cc' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://gomf6.roachtraffic.cc/?ed60434f11e7477e:0
+[   19712ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipv4.whatismyip.akamai.com/:0
+[   20262ms] [ERROR] Failed to load resource: the server responded with a status of 503 () @ https://gomf6.roachtraffic.cc/s.php:0
+[   20263ms] [ERROR] Failed to load resource: the server responded with a status of 503 () @ https://gomf6.roachtraffic.cc/s.php:0
+[   20364ms] [ERROR] Failed to load resource: the server responded with a status of 503 () @ https://gomf6.roachtraffic.cc/s.php:0
+[   20389ms] [ERROR] Failed to load resource: the server responded with a status of 503 () @ https://gomf6.roachtraffic.cc/s.php:0
+[   20409ms] [ERROR] Access to XMLHttpRequest at 'https://ipv4.seeip.org/' from origin 'https://gomf6.roachtraffic.cc' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://gomf6.roachtraffic.cc/?ed60434f11e7477e:0
+[   20409ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipv4.seeip.org/:0
+[   20447ms] [ERROR] Access to XMLHttpRequest at 'https://ipv6.seeip.org/' from origin 'https://gomf6.roachtraffic.cc' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://gomf6.roachtraffic.cc/?ed60434f11e7477e:0
+[   20447ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ipv6.seeip.org/:0
+[   20478ms] [ERROR] Failed to load resource: the server responded with a status of 503 () @ https://gomf6.roachtraffic.cc/s.php:0
+[   20548ms] [ERROR] Failed to load resource: the server responded with a status of 503 () @ https://gomf6.roachtraffic.cc/s.php:0
+[   20553ms] [ERROR] Failed to load resource: the server responded with a status of 503 () @ https://gomf6.roachtraffic.cc/s.php:0

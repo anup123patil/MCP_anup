@@ -1,0 +1,11 @@
+[    3259ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ http://www.automationpractice.pl/favicon.ico:0
+[    7076ms] [WARNING] [GPT] PubAdsService.set is deprecated, use googletag.setConfig({adsenseAttributes: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202610060101/pubads_impl.js:22
+[    7079ms] [LOG] campaign_ids targeting NOT SET (refresh) - cookie absent or empty @ https://www.tv9hindi.com/education/what-right-way-to-use-ai-in-education-an-iit-kharagpur-professor-explains-difference-3931972.html?utm_source=Affiliate&utm_medium=display&utm_campaign=Oct26:3503
+[    7193ms] [LOG] First visit â€” creating new session. @ https://static.tv9hindi.com/session-tracking.js?ver=1:0
+[    7195ms] [LOG] Cookie Updated: {"session_id":"861974b3-7f1a-4ca7-9361-bd7bbc38f1cd","session_start_ts":"2026-10-11T13:15:52.406Z"} @ https://static.tv9hindi.com/session-tracking.js?ver=1:0
+[    7196ms] [LOG] New Session Created {session_id: 861974b3-7f1a-4ca7-9361-bd7bbc38f1cd, session_start_ts: 2026-10-11T13:15:52.406Z} @ https://static.tv9hindi.com/session-tracking.js?ver=1:0
+[    7430ms] [LOG] [RS] SDK Script Initiated @ :2
+[    8596ms] [LOG] [RS] SDK Loaded and Ready @ :2
+[   10069ms] [LOG] isMobile: false @ https://www.tv9hindi.com/education/what-right-way-to-use-ai-in-education-an-iit-kharagpur-professor-explains-difference-3931972.html?utm_source=Affiliate&utm_medium=display&utm_campaign=Oct26:2002
+[   10069ms] [LOG] Loading desktop ads @ https://www.tv9hindi.com/education/what-right-way-to-use-ai-in-education-an-iit-kharagpur-professor-explains-difference-3931972.html?utm_source=Affiliate&utm_medium=display&utm_campaign=Oct26:2005

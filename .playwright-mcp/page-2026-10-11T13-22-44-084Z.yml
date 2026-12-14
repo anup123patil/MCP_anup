@@ -1,0 +1,20 @@
+- generic [ref=f23e2]:
+  - banner [ref=f23e3]:
+    - link [ref=f23e4] [cursor=pointer]:
+      - /url: https://demoqa.com
+  - generic [ref=f23e72]:
+    - generic [ref=f23e75]:
+      - generic [ref=f23e76]: Elements
+      - generic [ref=f23e88]:
+        - generic [ref=f23e89] [cursor=pointer]: Forms
+        - list [ref=f23e102]:
+          - listitem [ref=f23e103] [cursor=pointer]:
+            - link "Practice Form" [ref=f23e104]:
+              - /url: /automation-practice-form
+      - generic [ref=f23e107]: Alerts, Frame & Windows
+      - generic [ref=f23e119]: Widgets
+      - generic [ref=f23e132]: Interactions
+      - generic [ref=f23e144]: Book Store Application
+    - generic [ref=f23e156]: Please select an item from left to start practice.
+  - contentinfo [ref=f23e69]:
+    - generic [ref=f23e70]: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

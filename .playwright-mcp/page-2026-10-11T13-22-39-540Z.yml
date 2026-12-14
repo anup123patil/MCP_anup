@@ -1,0 +1,29 @@
+- generic [ref=f23e2]:
+  - banner [ref=f23e3]:
+    - link [ref=f23e4] [cursor=pointer]:
+      - /url: https://demoqa.com
+  - generic [ref=f23e7]:
+    - link [ref=f23e9] [cursor=pointer]:
+      - /url: https://www.toolsqa.com/selenium-training/
+      - img "Selenium Online Training" [ref=f23e10]
+    - generic [ref=f23e12]:
+      - link [ref=f23e13] [cursor=pointer]:
+        - /url: /elements
+        - heading "Elements" [level=5] [ref=f23e21]
+      - link [ref=f23e22] [cursor=pointer]:
+        - /url: /forms
+        - heading "Forms" [level=5] [ref=f23e31]
+      - link [ref=f23e32] [cursor=pointer]:
+        - /url: /alertsWindows
+        - heading "Alerts, Frame & Windows" [level=5] [ref=f23e40]
+      - link [ref=f23e41] [cursor=pointer]:
+        - /url: /widgets
+        - heading "Widgets" [level=5] [ref=f23e50]
+      - link [ref=f23e51] [cursor=pointer]:
+        - /url: /interaction
+        - heading "Interactions" [level=5] [ref=f23e59]
+      - link [ref=f23e60] [cursor=pointer]:
+        - /url: /books
+        - heading "Book Store Application" [level=5] [ref=f23e68]
+  - contentinfo [ref=f23e69]:
+    - generic [ref=f23e70]: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

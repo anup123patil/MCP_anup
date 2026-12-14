@@ -1,0 +1,369 @@
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - generic [ref=f2e4]:
+      - link "News9" [ref=f2e5] [cursor=pointer]:
+        - /url: https://www.news9live.com/
+      - link "ಕನ್ನಡ" [ref=f2e6] [cursor=pointer]:
+        - /url: https://tv9kannada.com/
+      - link "తెలుగు" [ref=f2e7] [cursor=pointer]:
+        - /url: https://tv9telugu.com/
+      - link "मराठी" [ref=f2e8] [cursor=pointer]:
+        - /url: https://www.tv9marathi.com/
+      - link "ગુજરાતી" [ref=f2e9] [cursor=pointer]:
+        - /url: https://tv9gujarati.com/
+      - link "বাংলা" [ref=f2e10] [cursor=pointer]:
+        - /url: https://tv9bangla.com/
+      - link "ਪੰਜਾਬੀ" [ref=f2e11] [cursor=pointer]:
+        - /url: https://tv9punjabi.com/
+      - link "தமிழ்" [ref=f2e12] [cursor=pointer]:
+        - /url: https://www.tv9tamilnews.com/
+      - link "മലയാളം" [ref=f2e13] [cursor=pointer]:
+        - /url: https://www.malayalamtv9.com/
+      - link "मनी9" [ref=f2e14] [cursor=pointer]:
+        - /url: https://www.money9live.com/
+      - link "TV9-UP" [ref=f2e15] [cursor=pointer]:
+        - /url: https://www.tv9up.com/
+    - generic [ref=f2e17]:
+      - link [ref=f2e19] [cursor=pointer]:
+        - /url: /
+        - img "Hindi news, हिंदी न्यूज़, Hindi Samachar, हिंदी समाचार, Latest Hindi News" [ref=f2e20]
+      - generic [ref=f2e21]:
+        - link "news brief" [ref=f2e22] [cursor=pointer]:
+          - /url: /news-brief
+        - link "Weather" [ref=f2e25] [cursor=pointer]:
+          - /url: /weather-forecast
+        - link "AQI" [ref=f2e28] [cursor=pointer]:
+          - /url: /aqi
+        - link "Live TV" [ref=f2e29] [cursor=pointer]:
+          - /url: /live-tv
+        - img [ref=f2e33] [cursor=pointer]
+        - generic "Hamburger Menu" [ref=f2e35]:
+          - generic [ref=f2e36] [cursor=pointer]
+    - generic [ref=f2e41]:
+      - img [ref=f2e43] [cursor=pointer]
+      - img "TV9 Network" [ref=f2e46]
+      - generic [ref=f2e47]:
+        - img "User" [ref=f2e49]
+        - generic [ref=f2e50]: Sign In
+        - button [ref=f2e51] [cursor=pointer]:
+          - iframe [ref=f2e53]:
+            - button "Sign in with Google. Opens in new tab" [ref=f23e3] [cursor=pointer]:
+              - generic [ref=f23e5]: Sign in with Google
+        - paragraph [ref=f2e55]:
+          - text: By signing in or creating an account, you agree with Associated Broadcasting Company's
+          - link "Terms & Conditions" [ref=f2e56] [cursor=pointer]:
+            - /url: https://www.tv9hindi.com/terms-and-conditions
+          - text: and
+          - link "Privacy Policy" [ref=f2e57] [cursor=pointer]:
+            - /url: https://www.tv9hindi.com/privacy-policy
+          - text: .
+      - link "Subscribe Whatsapp Channel" [ref=f2e60] [cursor=pointer]:
+        - /url: https://www.whatsapp.com/channel/0029Va4yS5m3wtbD93xxUG1I?src=wa_header
+    - generic [ref=f2e65]:
+      - link "home" [ref=f2e66] [cursor=pointer]:
+        - /url: /
+      - link "देश" [ref=f2e69] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/india
+      - link "राज्य" [ref=f2e70] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/state
+      - link "Sports9" [ref=f2e71] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/sports
+      - link "मनोरंजन" [ref=f2e72] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/entertainment
+      - link "दुनिया" [ref=f2e73] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/world
+      - link "फोटो" [ref=f2e74] [cursor=pointer]:
+        - /url: /photo-gallery
+      - link "बिजनेस" [ref=f2e75] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/business
+      - link "चुनाव 2026" [ref=f2e76] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/elections/assembly-election
+      - link "टेक" [ref=f2e77] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/technology
+      - link "धर्म" [ref=f2e78] [cursor=pointer]:
+        - /url: /religion
+      - link "ऑटो" [ref=f2e79] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/automobile
+      - link "लाइफस्‍टाइल" [ref=f2e80] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/lifestyle
+      - link "राशिफल" [ref=f2e81] [cursor=pointer]:
+        - /url: /religion/rashiphal
+      - link "वीडियो" [ref=f2e82] [cursor=pointer]:
+        - /url: /videos
+      - link "एजुकेशन" [ref=f2e83] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/education
+      - link "नॉलेज" [ref=f2e84] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/knowledge
+      - link "ट्रेंडिंग" [ref=f2e85] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/trending
+  - main [ref=f2e86]:
+    - generic [ref=f2e87]:
+      - text: विज्ञापन
+      - iframe [ref=f2e90]:
+        - link [ref=f14e2] [cursor=pointer]:
+          - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsvcebOKMoxx2IMn8DJzLwcNIlWm1iLIcm1Wd6S4-Ib97H2sTXoRiMhsvuW8Qq-rCLOZz9zLOisRIBCpMYrRUVMA5TZx0GEdfm0lJ1vqnnSwvshMkPtcsbW1H1btppnUe-xErLJfeijSFBK-XyR7z8ZuYrTb2uftdI5hgnsRs7qBcNtnHGnPF0NyFCn4nuMkENY_BuWewsIuu1pNs-ycTCUUIm-Ag9VzCa2mpGahkCFAOVc0cmJouLthOBqpR_q4cvr5qvXY8VxbgipzjYfxRcRTDroEV5kZSALligyJ7eYvR2zJi2vZunXovU2cKLI5ibGxCw5GJyz_FedP1nm2tIhfUyLawZJEZiXP3yEXw5AIdb25VwJppj6QVuWA4oWCRoud0GzBKaWToxgWetDCnFjKFu-3bd5744oBMk7c_8QiMDr8lZUuXFyVey2RMW8Nd7Sez1j9i6VC3GaosyMWe9mw&sai=AMfl-YSfpoquoWH-7nbg5V8Dupo0lQpaUpGGwTEu42F-7mO-s1BwMpIkdgXxobB0tTB1h4dOVYT3zlLtANtdAqJOBc56IkbArWzxa9I4fe0NX5mrBYHSdAdc8HOTUdz1fvsk08102vabSr0dTffNORysycLFZEALlLNur_zRIi2OPeynLejgXn_WCAXjd9C2NjXLU9gL29xGoJPMn29ZCZhCoj8YsHuIFfxmVreGxqtJemEYY2OF2zYAEB20UJo_KYSb_t2AFlc73qr-1nxDZ8aEPQU9VQ1ziIFJP6dFfTDQoYuRjSCp9j0iCH0Nwsc2jlzyOuvdAg7OJCi0JE31xsLdeGXYJgV6XWeUgH0QYUOhqy5sRC_af_v1msqWaUbbwqPLhVyK-RqJAdxllYVm0q9IQyKGm3UywHpxB644uJFSlr54Kdc&sig=Cg0ArKJSzFHL3Ce7FXFl&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=http://up.gov.in
+    - generic [ref=f2e92]:
+      - link "Hindi News" [ref=f2e94] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com
+      - link "Education" [ref=f2e96] [cursor=pointer]:
+        - /url: https://www.tv9hindi.com/education
+      - text: What right way to use AI in education An IIT Kharagpur professor explains difference
+    - generic [ref=f2e97]:
+      - generic [ref=f2e99]:
+        - heading "पढ़ाई में AI का सही इस्तेमाल क्या है? IIT खड़गपुर के प्रोफेसर ने समझाया अंतर" [level=1] [ref=f2e100]
+        - heading "पढ़ाई में AI का इस्तेमाल बढ़ने के बीच IIT खड़गपुर के प्रोफेसर प्लाबन कुमार भौमिक ने बताया कि AI से सीधे जवाब लेने के बजाय उसकी मदद से खुद समस्या हल करना सीखना ज्यादा जरूरी है." [level=2] [ref=f2e101]
+        - text: विज्ञापन
+        - generic [ref=f2e102]:
+          - img "पढ़ाई में AI का सही इस्तेमाल क्या है? IIT खड़गपुर के प्रोफेसर ने समझाया अंतर" [ref=f2e104]
+          - generic [ref=f2e105]: AI से सीधे जवाब लेना सही या गलत?
+        - generic [ref=f2e107]:
+          - 'figure "सपना यादव | Updated on: Oct 11, 2026 11:12 AM IST" [ref=f2e108]':
+            - link [ref=f2e111] [cursor=pointer]:
+              - /url: /author/sapna-yadav
+              - img "सपना यादव" [ref=f2e112]
+            - generic [ref=f2e113]:
+              - link "सपना यादव" [ref=f2e114] [cursor=pointer]:
+                - /url: /author/sapna-yadav
+              - text: "|"
+              - generic [ref=f2e115]: "Updated on: Oct 11, 2026 11:12 AM IST"
+          - generic [ref=f2e116]:
+            - link [ref=f2e118] [cursor=pointer]:
+              - /url: https://www.google.com/preferences/source?q=tv9hindi.com
+              - img "Google News Badge" [ref=f2e119]
+            - generic [ref=f2e120] [cursor=pointer]: Share
+        - generic [ref=f2e124]:
+          - heading "3 मुख्य बातें" [level=3] [ref=f2e128]
+          - list [ref=f2e130]:
+            - listitem [ref=f2e131]: IIT खड़गपुर के प्रोफेसर ने शिक्षा में AI के सही इस्तेमाल पर जोर दिया.
+            - listitem [ref=f2e132]: AI से काम करवाना और AI की मदद से सीखना दोनों अलग हैं.
+            - listitem [ref=f2e133]: Cognitive Offloading में छात्र अपना काम AI को सौंप देते हैं.
+        - generic [ref=f2e134]:
+          - paragraph [ref=f2e135]: आर्टिफिशियल इंटेलिजेंस (AI) का इस्तेमाल पढ़ाई में तेजी से बढ़ रहा है. छात्र अब सवालों के जवाब पाने, असाइनमेंट तैयार करने और मुश्किल सब्जेक्ट को समझने के लिए AI टूल्स की मदद ले रहे हैं. हालांकि, क्या AI से हर सवाल का सीधा जवाब लेना वास्तव में सीखने में मदद करता है? भारतीय प्रौद्योगिकी संस्थान खड़गपुर (IIT Kharagpur) के प्रोफेसर प्लाबन कुमार भौमिक ने इस पर महत्वपूर्ण बात कही है. उनके मुताबिक, AI का सही इस्तेमाल छात्रों को खुद सोचने और समस्याओं का हल निकालने में मदद करना है.
+          - generic [ref=f2e136]:
+            - text: विज्ञापन
+            - iframe [ref=f2e139]:
+              - link [ref=f17e2] [cursor=pointer]:
+                - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjssRIm0bRy7lfVYeG0DqEZqCKSMGe7TPPCbc3nHY7X0LjJ4vQ42eBijxYeOp8Xm6HC-SkuPc8MyH7l8DCE_WP5ZWRHBD-X4K5Bb6-9CBzBGjyIeIxAN7RlTcuto6rm2ZfshzH17hZSUh-1DbKff7t3Ggied0-iwyfcGvmQthMPqqxo-ZH0Qr7XZ_ZycIYgww7YQ0uW8hg29p5SqkdIEE0scugCe7LeC3PMkJHw2K8D8JEOoncmFPbPecMdXDhoOTVE74EWwToT9pk9VYupPEozOsLBY8M9e1DXkGhfTVUbsyFLzJw_RGmJK6XiWfUKPz07sL3qVJ2tjF5QjfjX3oGsanXTQA9wrIL2BO-YjLQBKBtl8owX3WWTyTZxqdqxF-PK2C06lSifpKvxNGbna8XTfrX-ZHAucX4ryesGV0N4GYKIWoOAoh0mr-JRzG_VUmnUudPrEYw3uqeZEzYZkTP0z3Heg&sai=AMfl-YQtv6LI1I0CFBLOVOTwlgT1DZR7KUBHssgTnmjtJCNJHtOzthld1JTCTy7NzV1847mB1127CkxqsZ7N39PiHS8bZErdaon78EDQeQwwdsJyJqZAffI04N2pu3j2wLqDWIWRNj5ulfAN4F-De9B9cjev2ppRP1PPR76W3puFkbiKoWC0w6Hnz3I-JXfQ_GyBQ3aTISIZ-9BzPDBm6JHgX5Clw5w7eZlb4ZpIfGZJ0ieCswsXLV0vHge69Eo7pFiVrzsdB0x-F3MY3l6aIr438_Jl9CpZbC8eE8Em7IRCtYl4S9Hfj2vEt5BKE_-5MZ0H2qF1YOGjtskLbcIDjN0syp8Sq7RZw9smqBEkoIAhbVNImADCYevFcEvRnHK38WKvmW0E8zpQwRMEeZizMC1fKc0mTgK20PRvbAV5uN9mCX-A73k&sig=Cg0ArKJSzNY02YXSogZX&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=http://up.gov.in
+          - heading "AI से काम करवाना और AI की मदद से सीखना अलग" [level=3] [ref=f2e140]
+          - paragraph [ref=f2e141]: IIT खड़गपुर के आर्टिफिशियल इंटेलिजेंस विभाग के प्रोफेसर और राष्ट्रीय डिजिटल पुस्तकालय के प्रमुख अन्वेषक प्लाबन कुमार भौमिक ने शिक्षा में AI के इस्तेमाल को लेकर दो अवधारणाओं के बीच अंतर समझाया है. इनमें संज्ञानात्मक ऑफलोडिंग और संज्ञानात्मक स्कैफोल्डिंग शामिल हैं. संज्ञानात्मक ऑफलोडिंग का मतलब है कि छात्र अपना काम खुद करने के बजाय AI को सौंप देता है. ऐसे में AI सवाल का समाधान तो दे सकता है, लेकिन छात्र को उसे हल करने की प्रक्रिया सीखने का मौका नहीं मिलता. इसके विपरीत, संज्ञानात्मक स्कैफोल्डिंग में AI छात्र को सीखने के दौरान जरूरी मदद देता है, ताकि वह धीरे-धीरे खुद समस्या हल करना सीख सके.
+          - link [ref=f2e143] [cursor=pointer]:
+            - /url: https://www.tv9hindi.com/future-swipe/
+            - img "future-swipe-banner-web?w=980" [ref=f2e144]
+          - heading "क्या है फर्मी AI ट्यूटर की भूमिका?" [level=3] [ref=f2e145]
+          - paragraph [ref=f2e146]: प्रोफेसर भौमिक के मुताबिक, फर्मी AI ट्यूटर इसी दूसरे तरीके पर काम करता है. यह छात्रों को सीधे जवाब बताने के बजाय उन्हें सही दिशा में सोचने के लिए मार्गदर्शन करता है. इससे छात्र खुद सवाल को समझने, अलग-अलग तरीकों पर विचार करने और समाधान तक पहुंचने की कोशिश करते हैं. इस प्रक्रिया में AI एक सहायक की भूमिका निभाता है, जबकि समस्या हल करने की जिम्मेदारी छात्र की रहती है. इससे छात्रों की स्वतंत्र रूप से सोचने और तर्क करने की क्षमता को बढ़ावा मिल सकता है.
+          - generic [ref=f2e147]: विज्ञापन
+          - heading "AI सिर्फ टूल नहीं, सीखने का साथी" [level=3] [ref=f2e148]
+          - paragraph [ref=f2e149]: प्रोफेसर भौमिक ने कहा कि फर्मी AI ट्यूटर की खासियत इसका डिजाइन है. यह छात्रों को केवल जवाब देने वाला प्लेटफॉर्म नहीं, बल्कि सीखने के साथी के रूप में मदद करता है. इसका उद्देश्य छात्रों को AI पर पूरी तरह निर्भर बनाने के बजाय उन्हें अपने दम पर सीखने के लिए प्रेरित करना है. संस्थान के अनुसार, छात्र इस प्लेटफॉर्म का इस्तेमाल कर रहे हैं और आगे सीखने के लिए दोबारा लौट रहे हैं. इससे स्पष्ट होता है कि AI का इस्तेमाल सिर्फ जवाब जानने के लिए नहीं, बल्कि सीखने के लिए भी होना चाहिए.
+          - heading "शिक्षा में AI का भविष्य क्या होगा?" [level=3] [ref=f2e150]
+          - paragraph [ref=f2e151]: IIT खड़गपुर का मानना है कि शिक्षा में AI की भूमिका मानव सोच की जगह लेना नहीं, बल्कि उसे मजबूत बनाना है. अगर AI हर काम खुद कर देगा, तो छात्रों की सीखने की प्रक्रिया प्रभावित हो सकती है. इसलिए AI का इस्तेमाल इस तरह होना चाहिए कि छात्र सवाल पूछें, नई चीजें खोजें और खुद समाधान निकालें. यही तरीका तकनीक को एजुकेशन के लिए ज्यादा उपयोगी बना सकता है.
+          - generic [ref=f2e152]:
+            - img "सपना यादव" [ref=f2e154]
+            - generic [ref=f2e155]:
+              - generic [ref=f2e156]: सपना यादव
+              - generic [ref=f2e158]:
+                - paragraph [ref=f2e159]: दिल्ली में जन्मीं सपना यादव TV9 भारतवर्ष डिजिटल में बतौर असिस्‍टेंट प्रोड्यूसर के पद पर कार्यरत हैं. पत्रकारिता जगत में 4 वर्षों से ज्‍यादा के अनुभव के साथ काम जारी है. ह्यूमन इंटरेस्ट, राजनीति, वर्ल्ड, एजुकेशन, नॉलेज, करंट अफेयर्स से जुड़ी खबरों में खास दिलचस्पी रखती हैं. दिल्ली यूनिवर्सिटी से BA Hons. हिस्ट्री की पढ़ाई करने के बाद उन्‍होंने पत्रकारिता को लक्ष्‍य बनाया, फिर जामिया मिल्लिया इस्लामिया यूनिवर्सिटी से पीजी डिप्लोमा इन टीवी जर्नलिज्म किया, जामिया से ही हिस्ट्री में मास्टर्स भी किया और फिर इसके बाद गुरु जम्बेश्वर साइंस एंड टेक्नोलॉजी यूनिवर्सिटी से मास कम्युनिकेशन में मास्टर्स किया. मास कम्‍यूनिकेशन में पत्रकारिता की डिग्री लेने के बाद जमीनी स्तर पर खबरों के महत्व को समझा. इसके बाद उन्‍होंने बतौर ट्रेनी TV9 भारतवर्ष डिजिटल में एक साल तक काम किया. ट्रेनी के दौरान अलग-अलग तरह की खबरों का अनुभव लेने के बाद TV9 भारतवर्ष डिजिटल में असिस्‍टेंट प्रड्यूसर के पद पर काम शुरू किया. यहां पर एंकरिंग, वॉइस ओवर, वीडियो प्रोडक्शन, न्यूज राइटिंग जैसे काम किए. इस समय वह एजुकेशन डेस्क पर कार्यरत हैं और स्टूडेंट्स के लिए करियर से जुड़े विकल्पों, बोर्ड परीक्षाओं, नौकरियों और प्रतियोगी परीक्षाओं और यूनिवर्सिटीज की महत्वपूर्ण जानकारियों को कवर कर रही हैं. सपना यादव को ट्रेवल करना, लिखना- पढ़ना पसंद है और वो प्रकृति को करीब से महसूस करना ज्यादा पसंद करती हैं. पत्रकारिता में सफर अभी जारी है.
+                - link "Read More" [ref=f2e160] [cursor=pointer]:
+                  - /url: https://www.tv9hindi.com/author/sapna-yadav
+        - generic [ref=f2e161]:
+          - generic [ref=f2e162]:
+            - generic [ref=f2e163]: Follow Us
+            - generic [ref=f2e164]:
+              - link "Youtube" [ref=f2e165] [cursor=pointer]:
+                - /url: https://www.youtube.com/@TV9Bharatvarsh?sub_confirmation=1
+              - link "Google News" [ref=f2e168] [cursor=pointer]:
+                - /url: https://news.google.com/publications/CAAqJggKIiBDQklTRWdnTWFnNEtESFIyT1docGJtUnBMbU52YlNnQVAB?hl=hi&gl=IN&ceid=IN%3Ahi
+              - link "whatsapp follow" [ref=f2e171] [cursor=pointer]:
+                - /url: https://www.whatsapp.com/channel/0029Va4yS5m3wtbD93xxUG1I?src=wa_article
+          - link "LIVE TV" [ref=f2e175] [cursor=pointer]:
+            - /url: https://www.tv9hindi.com/live-tv
+            - generic [ref=f2e177]: LIVE
+            - generic [ref=f2e178]: TV
+        - generic [ref=f2e179]: विज्ञापन
+      - generic [ref=f2e180]:
+        - generic [ref=f2e182]:
+          - text: विज्ञापन
+          - iframe [ref=f2e185]:
+            - link [ref=f15e2] [cursor=pointer]:
+              - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsv4EYfOyAqcHPT-EI_3NcCXMJfOb3i4kzflK-vNasx07KftjVPbY04tDsM6n8u918YswkmjomTkCgAjK_6fQdGefVAn-GsFatjvIjkZ1acITHTv0okEoihTnmgi5d_jTf1Y2wC9uMBYeHHgyuoYEtS5QfYSW2iqZNjzFoQY6J75Ajan1w4XPPsmTcpB_NI0-uCOZNL76Gy-1dmlYWpcrgWuHKn2zrUPF-MxHWvRIV4jJSYzn0uM5XpmoeM_XLt4fA6nH1K1Z0eywgVLdI8_bqnRxiye_5jTtIyPf89Z-pZhPOpxLuTus45DXWfmuTlP2tn8zWieEyTy1LpJjO97AQ3S9M2lvETIwd4UcMZVWvevhT26eUvyBELbedN1ja1CQa0LiL7hMiItV_5gggk7o66u2KwTINBQGYP0KiKCHSwC7W-hOoDFpS3kBmOEyeGU_PQtfOhcJng38ewKu2MQVO_HvZIQedU&sai=AMfl-YQMFWMaHTsZJKh0Q163TU6igv2oR8jqFpxOr9I6248c-ARG5kjsVC0n7Yoo7Gq4LS2CF6KaVGKXu9U35OYhd45R8TS9T1cjztCIOeGygCxEN1r68ZbRkW6pxgL9-KKcMl7MmMQadrkna6qDa9ETdDBDdT7spZ_8_3K3HuoaH0rk_Ke-C4YwFIjigEHUfbkaUCNiguMOujDHyMGsnYnRwFWhIxrubk8dhT-slvfUdV3RvFYvycDRmf2A19m-olK1QiutPSp1hc3iarnPi5n0P3jGseyGWFcvmTFJL1NtcwBSJcZa2l0sYXoDDkCeOafwieHvmzF7dQcpagr4BsNm03MueImvtFTgVIWhtRCCPkIclSH-pIT3USR3uea9ANRo4U0ecKrJc4xMCQbWnjR_VUCQrNrJ1p1IJusrbks9uzW1_qU&sig=Cg0ArKJSzLQbidkOKt6v&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://gujaratinformation.gujarat.gov.in
+        - generic [ref=f2e187]:
+          - generic [ref=f2e188]:
+            - link "ताजा खबरें" [ref=f2e190] [cursor=pointer]:
+              - /url: /latest-news
+            - link "View more" [ref=f2e191] [cursor=pointer]:
+              - /url: /latest-news
+          - generic [ref=f2e194]:
+            - figure [ref=f2e195]:
+              - link "पढ़ाई में AI का सही इस्तेमाल क्या है? IIT खड़गपुर के प्रोफेसर ने बताया पढ़ाई में AI का सही इस्तेमाल क्या है? IIT खड़गपुर के प्रोफेसर ने बताया" [ref=f2e196] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/education/what-right-way-to-use-ai-in-education-an-iit-kharagpur-professor-explains-difference-3931972.html
+                - generic [ref=f2e197]: पढ़ाई में AI का सही इस्तेमाल क्या है? IIT खड़गपुर के प्रोफेसर ने बताया
+                - img "पढ़ाई में AI का सही इस्तेमाल क्या है? IIT खड़गपुर के प्रोफेसर ने बताया" [ref=f2e200]
+            - figure [ref=f2e201]:
+              - link "सीक्वल फिल्में करना पसंद नहीं करते हैं रजनीकांत, फिर क्यों की जेलर 2? सीक्वल फिल्में करना पसंद नहीं करते हैं रजनीकांत, फिर क्यों की जेलर 2?" [ref=f2e202] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/entertainment/south-cinema/why-south-superstar-rajinikanth-do-jailer-2-film-reacted-on-not-doing-sequel-movies-3931973.html
+                - generic [ref=f2e203]: सीक्वल फिल्में करना पसंद नहीं करते हैं रजनीकांत, फिर क्यों की जेलर 2?
+                - img "सीक्वल फिल्में करना पसंद नहीं करते हैं रजनीकांत, फिर क्यों की जेलर 2?" [ref=f2e206]
+            - figure [ref=f2e207]:
+              - link "दिल्ली प्रोटेस्टः देश सेवा के लिए हाजिर, अवमानना मामले की सुनवाई पर SC दिल्ली प्रोटेस्टः देश सेवा के लिए हाजिर, अवमानना मामले की सुनवाई पर SC" [ref=f2e208] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/india/sc-delhi-protest-contempt-hearing-sg-mehta-3931977.html
+                - generic [ref=f2e209]: दिल्ली प्रोटेस्टः देश सेवा के लिए हाजिर, अवमानना मामले की सुनवाई पर SC
+                - img "दिल्ली प्रोटेस्टः देश सेवा के लिए हाजिर, अवमानना मामले की सुनवाई पर SC" [ref=f2e212]
+            - figure [ref=f2e213]:
+              - link "दिल्ली CJP प्रोटेस्ट मामले में दीपके, रांका, सौरभ रिहा दिल्ली CJP प्रोटेस्ट मामले में दीपके, रांका, सौरभ रिहा" [ref=f2e214] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/cjp-leaders-abhijeet-dipke-ashutosh-ranka-saurav-das-released-delhi-protest-3931976.html
+                - generic [ref=f2e215]: दिल्ली CJP प्रोटेस्ट मामले में दीपके, रांका, सौरभ रिहा
+                - img "दिल्ली CJP प्रोटेस्ट मामले में दीपके, रांका, सौरभ रिहा" [ref=f2e218]
+            - figure [ref=f2e222]:
+              - link "कार खरीदारी का टूटेगा पिछले साल का रिकॉर्ड? क्या है सबसे बड़ी चुनौती कार खरीदारी का टूटेगा पिछले साल का रिकॉर्ड? क्या है सबसे बड़ी चुनौती" [ref=f2e223] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/business/festive-car-buying-price-hike-will-gst-rate-cuts-and-discounts-cushion-the-impact-3931911.html
+                - generic [ref=f2e224]: कार खरीदारी का टूटेगा पिछले साल का रिकॉर्ड? क्या है सबसे बड़ी चुनौती
+                - img "कार खरीदारी का टूटेगा पिछले साल का रिकॉर्ड? क्या है सबसे बड़ी चुनौती" [ref=f2e227]
+        - generic [ref=f2e228]:
+          - generic [ref=f2e229]:
+            - text: विज्ञापन
+            - iframe [ref=f2e232]:
+              - link [ref=f16e2] [cursor=pointer]:
+                - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsvGqkBtG8oemMJwZzx8NZGc8xAqAWrie43nLHoZKZrr6ENPLZ-Uz3MVCRNBR2u_105UaIdP6zauViouInABst9BeHQq2ElaKZ2oMNwsJS7a6ME9HEFgx-M7q5pM4g4UasxS2wvpMp8_g9wCWUGmNzuEEcGo4eQheuJXugsFiovVvj-JTahxi8DbJfnoz1zKO8-C_IQr8P_DhAR0DSaVzKZO9l37WkVVL819Bez5C9GkFZiKyztr0RNNa9SVVdfV2cWUomLifH3V_rTvvS2GVfkrEI5_qm-zHKiLg1lxMue-8MU8cBLtZtcpY_xd8K7Ow_qR1Z3tc8c3F3CtMzRRvg_8UxbSSfKyOG-su4RfdsrkzsR_VqxMqKwCZ7ggVKYnoiWnOCh2JaP-NZF9UIGdKNsGC2FiF6hxcsbzP-Vg1q9I2-Qpak30HpCyZn_ybivhNA4lqcjR7Al_H7mX42PsT0KtzuddEsWW5g&sai=AMfl-YRHYCVysEXwEJVMVzs6_QWJSik3lC7msJnrdo7qsaraDjUFXilmmsJcDsXcTkyThnOQ7hyh8URWO9YumcrY7GPczBk-A9-r2_dWgKEHx00ChndEs3QETKxKHRPuDaJ5bZeBL7pmHn3Q1HoamyKVT1ToWN_NKvK6aGkdT3I4ir2KhK20C2sYNljqCm8hZXWbeJmUKTfBGvxtbTsi0ZPQzL9zgkYkn0kVGGag32F48VA_-aBNESpnJE2xWRbF5iHt8c_vHYDOuKU5qYmygL9NRh_UadTtP2All3PU7r0DJKbIElVJmTdo19vo6KzZ5TplCxZTeUH3-979ugU4Lpv2RYUqw1FoC1ptuX-NpDG8cSMHzVtWhH7aTMsTlqsVWFs7O6NhGo0PUzsrSdCkYhRVmv7C7bPucFt-hc0xTNjxL_YV8Vc&sig=Cg0ArKJSzP7IaQ8_ApIu&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://www.facebook.com/UttarakhandDIPR
+          - text: विज्ञापन
+        - generic [ref=f2e234]:
+          - generic [ref=f2e235]:
+            - link "न्यूज़ वीडियो" [ref=f2e237] [cursor=pointer]:
+              - /url: /videos
+            - link "View more" [ref=f2e238] [cursor=pointer]:
+              - /url: /videos
+          - generic [ref=f2e241]:
+            - figure [ref=f2e242]:
+              - link "दिल्ली CJP प्रोटेस्ट मामले में दीपके, रांका, सौरभ रिहा दिल्ली CJP प्रोटेस्ट मामले में दीपके, रांका, सौरभ रिहा" [ref=f2e243] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/cjp-leaders-abhijeet-dipke-ashutosh-ranka-saurav-das-released-delhi-protest-3931976.html
+                - generic [ref=f2e244]: दिल्ली CJP प्रोटेस्ट मामले में दीपके, रांका, सौरभ रिहा
+                - img "दिल्ली CJP प्रोटेस्ट मामले में दीपके, रांका, सौरभ रिहा" [ref=f2e247]
+            - figure [ref=f2e251]:
+              - link "अभिजीत दिपके, सौरभ दास और आशुतोष रांका की मजिस्ट्रेट कोर्ट में पेशी अभिजीत दिपके, सौरभ दास और आशुतोष रांका की मजिस्ट्रेट कोर्ट में पेशी" [ref=f2e252] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/cjp-protest-abhijeet-dipke-saurav-das-ashutosh-ranka-magistrate-court-hearing-delhi-3931967.html
+                - generic [ref=f2e253]: अभिजीत दिपके, सौरभ दास और आशुतोष रांका की मजिस्ट्रेट कोर्ट में पेशी
+                - img "अभिजीत दिपके, सौरभ दास और आशुतोष रांका की मजिस्ट्रेट कोर्ट में पेशी" [ref=f2e256]
+            - figure [ref=f2e260]:
+              - link "दिल्ली में आज भी प्रदर्शनों को देखते हुए जंतर मंतर पर कड़ी सुरक्षा दिल्ली में आज भी प्रदर्शनों को देखते हुए जंतर मंतर पर कड़ी सुरक्षा" [ref=f2e261] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/delhi-jantar-mantar-protest-security-section-144-traffic-updates-today-hindi-3931954.html
+                - generic [ref=f2e262]: दिल्ली में आज भी प्रदर्शनों को देखते हुए जंतर मंतर पर कड़ी सुरक्षा
+                - img "दिल्ली में आज भी प्रदर्शनों को देखते हुए जंतर मंतर पर कड़ी सुरक्षा" [ref=f2e265]
+            - figure [ref=f2e269]:
+              - link "नेपाल में डेढ़ महीने बाद फिर तबाही, बूढ़ी गंडकी नदी में भयंकर सैलाब नेपाल में डेढ़ महीने बाद फिर तबाही, बूढ़ी गंडकी नदी में भयंकर सैलाब" [ref=f2e270] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/nepal-flash-flood-budhi-gandaki-river-causes-widespread-destruction-alerts-issued-3931949.html
+                - generic [ref=f2e271]: नेपाल में डेढ़ महीने बाद फिर तबाही, बूढ़ी गंडकी नदी में भयंकर सैलाब
+                - img "नेपाल में डेढ़ महीने बाद फिर तबाही, बूढ़ी गंडकी नदी में भयंकर सैलाब" [ref=f2e274]
+            - figure [ref=f2e278]:
+              - link "दिल्ली के बवाल पर राहुल गांधी, मोदी-शाह पर युवाओं और संविधान को निशाना दिल्ली के बवाल पर राहुल गांधी, मोदी-शाह पर युवाओं और संविधान को निशाना" [ref=f2e279] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/rahul-gandhi-delhi-cjp-protest-accuses-modi-shah-attack-youth-democracy-constitution-3931935.html
+                - generic [ref=f2e280]: दिल्ली के बवाल पर राहुल गांधी, मोदी-शाह पर युवाओं और संविधान को निशाना
+                - img "दिल्ली के बवाल पर राहुल गांधी, मोदी-शाह पर युवाओं और संविधान को निशाना" [ref=f2e283]
+            - figure [ref=f2e287]:
+              - link "सीजेपी नेताओं की हिरासत, राहुल गांधी के वोट चोरी आरोप सीजेपी नेताओं की हिरासत, राहुल गांधी के वोट चोरी आरोप" [ref=f2e288] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/delhi-cjp-protest-police-clampdown-jantar-mantar-rahul-gandhi-vote-theft-3931933.html
+                - generic [ref=f2e289]: सीजेपी नेताओं की हिरासत, राहुल गांधी के वोट चोरी आरोप
+                - img "सीजेपी नेताओं की हिरासत, राहुल गांधी के वोट चोरी आरोप" [ref=f2e292]
+            - figure [ref=f2e296]:
+              - link "अयोध्या बना सियासी अखाड़ा, CM योगी और अखिलेश यादव आमने-सामने अयोध्या बना सियासी अखाड़ा, CM योगी और अखिलेश यादव आमने-सामने" [ref=f2e297] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/cm-yogi-akhilesh-yadav-ayodhya-election-challenge-up-politics-2027-analysis-3931904.html
+                - generic [ref=f2e298]: अयोध्या बना सियासी अखाड़ा, CM योगी और अखिलेश यादव आमने-सामने
+                - img "अयोध्या बना सियासी अखाड़ा, CM योगी और अखिलेश यादव आमने-सामने" [ref=f2e301]
+            - figure [ref=f2e305]:
+              - link "दिल्ली में CJP विरोध प्रदर्शनों से व्यापारी परेशान दिल्ली में CJP विरोध प्रदर्शनों से व्यापारी परेशान" [ref=f2e306] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/delhi-cjp-protest-lajpat-rai-market-business-loss-2000-crore-impact-on-traders-3931902.html
+                - generic [ref=f2e307]: दिल्ली में CJP विरोध प्रदर्शनों से व्यापारी परेशान
+                - img "दिल्ली में CJP विरोध प्रदर्शनों से व्यापारी परेशान" [ref=f2e310]
+            - figure [ref=f2e314]:
+              - link "रूस पर प्रतिबंध की बात करने वाले ट्रंप अब पुतिन के मुरीद? रूस पर प्रतिबंध की बात करने वाले ट्रंप अब पुतिन के मुरीद?" [ref=f2e315] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/trump-russian-oil-paradox-america-first-faces-scrutiny-amidst-geopolitical-shifts-3931888.html
+                - generic [ref=f2e316]: रूस पर प्रतिबंध की बात करने वाले ट्रंप अब पुतिन के मुरीद?
+                - img "रूस पर प्रतिबंध की बात करने वाले ट्रंप अब पुतिन के मुरीद?" [ref=f2e319]
+            - figure [ref=f2e323]:
+              - link "जंतर-मंतर पर CJP का दूसरे दिन भी प्रदर्शन, सुरक्षा के पुख्ता इंतजाम जंतर-मंतर पर CJP का दूसरे दिन भी प्रदर्शन, सुरक्षा के पुख्ता इंतजाम" [ref=f2e324] [cursor=pointer]:
+                - /url: https://www.tv9hindi.com/videos/delhi-cjp-protest-day-2-jantar-mantar-march-thousands-arrested-traffic-diversion-3931894.html
+                - generic [ref=f2e325]: जंतर-मंतर पर CJP का दूसरे दिन भी प्रदर्शन, सुरक्षा के पुख्ता इंतजाम
+                - img "जंतर-मंतर पर CJP का दूसरे दिन भी प्रदर्शन, सुरक्षा के पुख्ता इंतजाम" [ref=f2e328]
+        - generic [ref=f2e333]:
+          - text: विज्ञापन
+          - iframe [ref=f2e336]:
+            - link [ref=f18e2] [cursor=pointer]:
+              - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsupm0rEbKYim8iqDd01Nks3mJIxH22Nh75xlZs_i1mnATQCQrUjpGQQFi9u9AiLqw_lmqBwNuhgrx_kxi-AZhwisZp4TsooMK03l4qem6FjOeHfU5n6a_UOyGcsjcAjnA_yaISdAfK9pMv_khRwIY99YIoKmeJTMoMbBuPaPrzDjpEPTwaXD6lAnObA4PrGT1tk0_fGAPFGpnwAIc0nSl7C1JrKrPl7tFzA6S69XyBuYJ9M1gH7J-bi0gWadlQcNzB0R-qAQDCI0n4n1HBZj2bGdMv90-5OYGFTWF6ib-6UYiaHANB3Stp5zsuNProeOFlKPSJ3LwbYPv1GS72EiMGw3ZaSJwcDS1nek1ALl49B3WkCC1wHkPi65brdbRnmux9QSEKY7FDVaW39zxPPqxtg-XQ_sJu06PUvlsXDYN8wq5zFpZUq9jeCL8JlC-zeELTBDt6QukxHtap0TdV1qsmlV-MUoQ&sai=AMfl-YRD238Dt7QZDD3UozsEP2mf7jpZ-bviQL-T8O7-nlsGAilbBtlxGcA8we4WciGTfFHhOVIX4n4z-e83fSlTkXKgWOlVtHzsF3nbqZM9tcTpnHQtgP1_hgWrNj3ZxM6BLj_JIV7-ZAXHWf3pFy0_dShUN4zFUscpw4AaO0Xz5a1FPhdYCFFAEpUCIgGWpkPNw1Kjz4BAjr1fNhmBK3iLO0pCBjvbXCUceKCmQr2sryR9WjeS6cN430RLIBbdSUsBURFpQpvJZOYxhRR4wrMcuh2WaY_-5Wg5PlMJBB1IWT56p2ku5YS2pprdgU1GBPNZGFAH6i7ZIzeEmi8ra8fZhAr3BnSxDezCES6Ghs0yTTpAuwNm9eiP-N8efExGy1FaGXr5iIhiXtDfqVlzRknZhGhERQluwHxrZmWV3MmG6AjeyOM&sig=Cg0ArKJSzGAiP9EFwuBt&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://www.facebook.com/UttarakhandDIPR
+  - contentinfo [ref=f2e337]:
+    - generic [ref=f2e339]:
+      - generic [ref=f2e340]:
+        - generic [ref=f2e341]:
+          - img "TV9 भारतवर्ष | Hindi News" [ref=f2e342]
+          - generic [ref=f2e343]:
+            - generic [ref=f2e344]: Follow US ON
+            - list [ref=f2e345]:
+              - listitem [ref=f2e346]:
+                - link "FaceBook" [ref=f2e347] [cursor=pointer]:
+                  - /url: https://www.facebook.com/TV9Bharatvarsh/
+              - listitem [ref=f2e350]:
+                - link "Twitter" [ref=f2e351] [cursor=pointer]:
+                  - /url: https://twitter.com/Tv9Bharatvarsh?s=08
+              - listitem [ref=f2e354]:
+                - link "Instagram" [ref=f2e355] [cursor=pointer]:
+                  - /url: https://www.instagram.com/tv9bharatvarsh/
+              - listitem [ref=f2e358]:
+                - link "Youtube" [ref=f2e359] [cursor=pointer]:
+                  - /url: https://www.youtube.com/tv9_bharatvarsh
+              - listitem [ref=f2e362]:
+                - link "google news" [ref=f2e363] [cursor=pointer]:
+                  - /url: https://news.google.com/publications/CAAqJggKIiBDQklTRWdnTWFnNEtESFIyT1docGJtUnBMbU52YlNnQVAB?hl=hi&gl=IN&ceid=IN%3Ahi
+        - generic [ref=f2e366]:
+          - link [ref=f2e367] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.tv9news
+            - img "Google Play Store" [ref=f2e368]
+          - link [ref=f2e369] [cursor=pointer]:
+            - /url: https://apps.apple.com/in/app/tv9-app-live-tv-latest-news/id1671484759
+            - img "App Store" [ref=f2e370]
+      - generic [ref=f2e371]:
+        - generic [ref=f2e372]:
+          - link "Contact Us" [ref=f2e373] [cursor=pointer]:
+            - /url: /contact
+          - link "About Us" [ref=f2e374] [cursor=pointer]:
+            - /url: /about
+          - link "Advertise With Us" [ref=f2e375] [cursor=pointer]:
+            - /url: /advertise-with-us
+          - link "Complaint Redressal" [ref=f2e376] [cursor=pointer]:
+            - /url: https://www.tv9.com/complaint-redressal-tv9-bharatvarsh.html
+          - link "Privacy Policy" [ref=f2e377] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Terms & Conditions" [ref=f2e378] [cursor=pointer]:
+            - /url: https://www.tv9hindi.com/terms-and-conditions
+        - generic [ref=f2e379]:
+          - strong [ref=f2e380]: "Network Sites:"
+          - list [ref=f2e381]:
+            - listitem [ref=f2e382]:
+              - link "TV9 Marathi" [ref=f2e383] [cursor=pointer]:
+                - /url: https://www.tv9marathi.com
+            - listitem [ref=f2e384]:
+              - link "TV9 Telugu" [ref=f2e385] [cursor=pointer]:
+                - /url: https://tv9telugu.com
+            - listitem [ref=f2e386]:
+              - link "TV9 Kannada" [ref=f2e387] [cursor=pointer]:
+                - /url: https://tv9kannada.com
+            - listitem [ref=f2e388]:
+              - link "TV9 Bangla" [ref=f2e389] [cursor=pointer]:
+                - /url: https://tv9bangla.com
+            - listitem [ref=f2e390]:
+              - link "TV9 Gujarati" [ref=f2e391] [cursor=pointer]:
+                - /url: https://tv9gujarati.com
+            - listitem [ref=f2e392]:
+              - link "TV9 Punjabi" [ref=f2e393] [cursor=pointer]:
+                - /url: https://tv9punjabi.com
+            - listitem [ref=f2e394]:
+              - link "TV9 Tamil" [ref=f2e395] [cursor=pointer]:
+                - /url: https://www.tv9tamilnews.com
+            - listitem [ref=f2e396]:
+              - link "TV9 Malayalam" [ref=f2e397] [cursor=pointer]:
+                - /url: https://www.malayalamtv9.com
+            - listitem [ref=f2e398]:
+              - link "TV9 UP" [ref=f2e399] [cursor=pointer]:
+                - /url: https://www.tv9up.com
+            - listitem [ref=f2e400]:
+              - link "News9 LIVE" [ref=f2e401] [cursor=pointer]:
+                - /url: https://www.news9live.com
+            - listitem [ref=f2e402]:
+              - link "Money9 LIVE" [ref=f2e403] [cursor=pointer]:
+                - /url: https://www.money9live.com
+        - generic [ref=f2e404]: Copyright © 2026 TV9 Bharatvarsh. All Rights Reserved.
