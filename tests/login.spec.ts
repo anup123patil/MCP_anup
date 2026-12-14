@@ -10,6 +10,7 @@ test('user can log in and log out', async ({ page }) => {
   await expect(page.getByText('Welcome sureshit')).toBeVisible();
 
   await page.getByRole('link', { name: 'Logout' }).click();
+  console.log('User has logged out successfully');
 
   const rightMenu = page.frameLocator('iframe[name="rightMenu"]');
   await expect(rightMenu.locator('input[name="txtUserName"]')).toBeVisible();
